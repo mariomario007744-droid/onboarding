@@ -12,7 +12,7 @@ class OnboardingFirstView extends StatelessWidget {
       body: Stack(
         children: [
           Positioned.fill(
-            child: ImageOnboarding(image: "assets/Picsart_26-07-11_22-05-09-183.png"),
+            child: ImageOnboarding(image: "assets/Picsart_26-07-12_01-47-55-584.png"),
           ),
           SafeArea(
             child: Column(

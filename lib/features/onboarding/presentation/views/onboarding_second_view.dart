@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:test/features/onboarding/presentation/views/get_started_view.dart';
 import 'package:test/features/onboarding/presentation/views/widgets/image_onboarding.dart';
 import 'package:test/features/onboarding/presentation/views/widgets/onboarding_view_body.dart';
 import 'package:test/features/onboarding/presentation/views/widgets/skip_button_onboarding.dart';
@@ -11,7 +12,7 @@ class OnboardingSecondView extends StatelessWidget {
       body: Stack(
         children: [
           Positioned.fill(
-            child: ImageOnboarding(image: 'assets/Picsart_26-07-11_22-06-55-394.png'),
+            child: ImageOnboarding(image: 'assets/Picsart_26-07-12_01-11-08-360.png'),
           ),
           SafeArea(
             child: Column(
@@ -25,7 +26,7 @@ class OnboardingSecondView extends StatelessWidget {
                   title: 'Detailed Info, Smarter Decisions',
                   subtitle:
                       'Get all the details you need from sizes to descriptions, making your shopping experience smooth and hassle-free.',
-                  buttonText: 'Next',
+                  buttonText: "Next",
                   onPressed: () => navigationLogic(context),
                 ),
               ],
@@ -36,7 +37,7 @@ class OnboardingSecondView extends StatelessWidget {
     );
   }
     void navigationLogic(BuildContext context) {
-    Navigator.push(context, MaterialPageRoute(builder: (context)=> OnboardingSecondView()));
+    Navigator.push(context, MaterialPageRoute(builder: (context)=> GetStartedView()));
   }
 }
 
